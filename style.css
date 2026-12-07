@@ -1,0 +1,43 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(circle at 50% 0%, #242b3b 0, #111318 48%); color: #f4f5f7; padding: 36px 18px; }
+.app { width: min(680px, 100%); margin: 0 auto; }
+header, .brand, .section-heading, .actions, .task { display: flex; align-items: center; justify-content: space-between; }
+.brand { justify-content: flex-start; gap: 13px; }
+.mark { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 15px; background: #f07852; color: #17191f; font-size: 30px; font-weight: 800; }
+h1, h2, p { margin: 0; }
+h1 { font-size: 21px; letter-spacing: -.5px; }
+.brand p, footer, .status, .empty { color: #9ba3b3; }
+.brand p { margin-top: 3px; font-size: 13px; }
+.tag, .eyebrow { color: #f08b69; font-size: 10px; font-weight: 800; letter-spacing: 1.6px; }
+.tag { border: 1px solid #424958; padding: 8px 10px; border-radius: 99px; }
+.timer-card, .tasks-card { background: #1b1f28; border: 1px solid #303644; border-radius: 22px; padding: 28px; margin-top: 26px; box-shadow: 0 18px 50px #0003; }
+.timer-card { text-align: center; }
+.modes { display: flex; justify-content: center; gap: 7px; margin: 22px 0 16px; }
+button { font: inherit; cursor: pointer; border: 0; }
+.mode { color: #aeb5c2; background: transparent; border-radius: 99px; padding: 9px 13px; font-size: 13px; }
+.mode.active { background: #343b49; color: white; }
+.time { font-size: clamp(66px, 16vw, 104px); font-weight: 750; letter-spacing: -6px; font-variant-numeric: tabular-nums; line-height: 1.15; margin: 10px 0; }
+.status { font-size: 14px; min-height: 20px; }
+.actions { justify-content: center; gap: 10px; margin-top: 25px; }
+.primary, .secondary, .add { border-radius: 12px; padding: 12px 22px; font-weight: 700; }
+.primary { background: #f07852; color: #17191f; min-width: 145px; }
+.secondary { background: #303644; color: #e9ebef; }
+.tasks-card { margin-top: 16px; }
+.section-heading { margin-bottom: 20px; }
+h2 { font-size: 21px; margin-top: 5px; }
+#task-count { color: #aeb5c2; font-size: 12px; }
+form { display: flex; gap: 9px; }
+input { min-width: 0; flex: 1; background: #11151c; border: 1px solid #394151; border-radius: 11px; color: white; padding: 13px 14px; font: inherit; outline: none; }
+input:focus { border-color: #f07852; }
+.add { width: 47px; padding: 0; font-size: 25px; background: #f07852; color: #17191f; }
+ul { list-style: none; padding: 0; margin: 15px 0 0; }
+.task { gap: 12px; padding: 12px 2px; border-bottom: 1px solid #303644; }
+.task label { display: flex; align-items: center; gap: 10px; min-width: 0; overflow-wrap: anywhere; }
+.task input { flex: 0 0 auto; accent-color: #f07852; width: 17px; height: 17px; }
+.task.done span { color: #798292; text-decoration: line-through; }
+.delete { color: #aeb5c2; background: transparent; font-size: 19px; padding: 3px 8px; }
+.empty { text-align: center; font-size: 13px; padding: 20px 0 5px; }
+footer { text-align: center; font-size: 12px; margin: 22px 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 480px) { body { padding: 22px 13px; } .timer-card, .tasks-card { padding: 21px 17px; } .tag { font-size: 9px; } .mode { padding: 8px 10px; } }

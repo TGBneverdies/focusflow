@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <title>FocusFlow — Study Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand"><span class="mark">◷</span><div><h1>FocusFlow</h1><p>Make a little progress every day.</p></div></div>
+      <span class="tag">STUDY MODE</span>
+    </header>
+
+    <section class="timer-card" aria-labelledby="timer-heading">
+      <p class="eyebrow" id="timer-heading">FOCUS SESSION</p>
+      <nav class="modes" aria-label="Timer mode">
+        <button class="mode active" data-minutes="25">Focus</button>
+        <button class="mode" data-minutes="5">Short break</button>
+        <button class="mode" data-minutes="15">Long break</button>
+      </nav>
+      <div class="time" id="time" aria-live="polite">25:00</div>
+      <p class="status" id="status">Ready when you are.</p>
+      <div class="actions">
+        <button class="primary" id="start">Start focus</button>
+        <button class="secondary" id="reset">Reset</button>
+      </div>
+    </section>
+
+    <section class="tasks-card">
+      <div class="section-heading"><div><p class="eyebrow">YOUR PLAN</p><h2>Today's tasks</h2></div><span id="task-count">0 tasks</span></div>
+      <form id="task-form">
+        <label class="sr-only" for="task-input">Add a task</label>
+        <input id="task-input" maxlength="90" placeholder="e.g. Revise photosynthesis" autocomplete="off">
+        <button class="add" type="submit" aria-label="Add task">+</button>
+      </form>
+      <ul id="task-list"></ul>
+      <p class="empty" id="empty">No tasks yet. Add one small goal to get started.</p>
+    </section>
+    <footer>Built for calm, focused study sessions. Your tasks stay in this browser.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
